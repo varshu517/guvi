@@ -1,0 +1,13 @@
+{
+    "name": "solai/guvi_intern",
+    "description": "project for internship",
+    "authors": [
+        {
+            "name": "Solai Sri Varshini",
+            "email": "solaisrivarshini@gmail.com"
+        }
+    ],
+    "require": {
+        "mongodb/mongodb": "^2.1"
+    }
+}
